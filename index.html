@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brawl Stars Fan-Seite</title>
+  <style>
+    body {
+      font-family: 'Trebuchet MS', sans-serif;
+      background: linear-gradient(180deg, #003366, #000);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+	padding: 30px;
+ 	 text-align: center;
+ 	 margin-top: 60px; /* Abstand, damit Inhalt nicht verdeckt wird */
+    }
+
+
+    header {
+      background-color: #ffcc00;
+      text-align: center;
+      padding: 20px 0;
+      color: black;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    nav {
+	position: fixed;     /* fixiert die Leiste */
+	  top: 0;              /* immer oben */
+ 	 left: 0;
+ 	 width: 100%;         /* volle Breite */
+      background-color: #222;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+	 z-index: 1000;       /* bleibt über allem */
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #ffcc00;
+      color: black;
+      border-radius: 5px;
+    }
+
+    .content {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .carousel-container {
+      position: relative;
+      max-width: 600px;
+      margin: 20px auto;
+      overflow: hidden;
+      background: #1a1a1a;
+      border-radius: 15px;
+      padding: 20px;
+    }
+
+    .carousel-slide {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .brawler-card {
+      min-width: 100%;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .brawler-card img {
+      width: 150px;
+      border-radius: 50%;
+    }
+
+    .carousel-buttons {
+      margin-top: 10px;
+    }
+
+    .carousel-buttons button {
+      background-color: #ffcc00;
+      border: none;
+      padding: 10px 20px;
+      margin: 0 5px;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    .carousel-buttons button:hover {
+      background-color: #ffaa00;
+    }
+
+    ul {
+      text-align: left;
+      max-width: 700px;
+      margin: auto;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    section {
+      margin-bottom: 50px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #111;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    ⭐ Brawl Stars Fan-Seite ⭐
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#brawler">Brawler</a>
+    <a href="#info">Infos</a>
+    <a href="#updates">Updates</a>
+    <a href="#tips">Tipps</a>
+  </nav>
+
+  <!-- Home -->
+  <section class="content" id="home">
+    <h2>Willkommen, Brawler!</h2>
+    <p>Hier findest du Infos über deine Lieblingsbrawler, die neuesten Updates und coole Tipps zum Spiel.</p>
+  </section>
+
+  <!-- Brawler -->
+  <section class="content" id="brawler">
+    <h2>Brawler Übersicht</h2>
+    <p>Brawler sind die spielbaren Charaktere in Brawl Stars. Jeder Brawler hat einen Standardangriff, eine Super-Fähigkeit (starke Attacke), optional Zubehör und Star Powers.</p>
+    <p>Rollen: Tanks, Nahkämpfer, Fernkämpfer, Support/Heiler, Damage Dealer.</p>
+    <p>Seltenheiten: gewöhnlich, selten, super-selten, episch, mythisch, legendär.</p>
+    <p>Freischalten: über Starr-Pfad, Brawl Pass oder im Shop/Angebote.</p>
+
+    <h3>Beispiel-Brawler</h3>
+    <div class="carousel-container">
+      <div class="carousel-slide" id="carousel-slide">
+        <div class="brawler-card">
+          <img src="https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJwYXRoIjoic3VwZXJjZWxsXC9maWxlXC9ZMWFjZmlnMzJmU3N2QTRRdVRGZC5naWYifQ:supercell:LZ9uDOVc_YZ5y02FRxMFepn15WURf6C-jJ_lCS0LQAE?width=2400" alt="Shelly">
+          <h3>Shelly</h3>
+          <button onclick="showInfo('Shelly ist ein Nahkampf-Brawler mit hoher Schadenswirkung auf kurze Distanz.')">Mehr Info</button>
+        </div>
+        <div class="brawler-card">
+          <img src="https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJwYXRoIjoic3VwZXJjZWxsXC9maWxlXC9pRm55V0hKRkRRQmZCVFVnVWtzbS5naWYifQ:supercell:1Q8edtjIe3KzxMhjW2RjjBOYwf_42zOKyq734GFgFfI?width=2400" alt="Colt">
+          <h3>Colt</h3>
+          <button onclick="showInfo('Colt ist ein Fernkämpfer, der schnellen, präzisen Schaden austeilt.')">Mehr Info</button>
+        </div>
+        <div class="brawler-card">
+          <img src="https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJwYXRoIjoic3VwZXJjZWxsXC9maWxlXC9GcTR5UkZ6b2JCM2pQbXBlRFZpbi5naWYifQ:supercell:fQKKsdR-DBEWqJQtPkehWKccspfP6nGDrFStgaEhRAM?width=2400" alt="Nita">
+          <h3>Nita</h3>
+          <button onclick="showInfo('Nita kann ihren Bären beschwören und Gegner überraschen.')">Mehr Info</button>
+        </div>
+        <div class="brawler-card">
+          <img src="https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJwYXRoIjoic3VwZXJjZWxsXC9maWxlXC9zcUFza2hBYm1nTDJXZ25zOEtjWi5naWYifQ:supercell:7uhvQWNLSSzBFzxqEsz69ba8QoCf8tc7B7y38ilUpcw?width=2400" alt="Fang">
+          <h3>Fang</h3>
+          <button onclick="showInfo('Fang ist ein schneller Nahkämpfer mit hoher Mobilität und Spezialattacken.')">Mehr Info</button>
+        </div>
+        <div class="brawler-card">
+          <img src="https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJwYXRoIjoic3VwZXJjZWxsXC9maWxlXC9FMWU2S21wTm4yY2p6SnEzWVJNZi5naWYifQ:supercell:PHe3D-W4zjwaYoHn1iTe9HGEHEZy5FxslB0qQsSZreY?width=2400" alt="Stu">
+          <h3>Stu</h3>
+          <button onclick="showInfo('Stu ist ein Fernkämpfer, der Gegner mit Geschwindigkeit und Feuerkraft überrascht.')">Mehr Info</button>
+        </div>
+        <div class="brawler-card">
+          <img src="https://cdn-assets-eu.frontify.com/s3/frontify-enterprise-files-eu/eyJwYXRoIjoic3VwZXJjZWxsXC9maWxlXC93OUhGd1AxbjNHbzg3M0VSOWVxMS5naWYifQ:supercell:txI1bUWEu_4CWyAVnqMG37Df_P34ygwPwWrk5PYBGf8?width=2400" alt="Mortis">
+          <h3>Mortis</h3>
+          <button onclick="showInfo('Mortis ist ein Nahkämpfer mit hoher Mobilität, der Gegner schnell angreifen kann.')">Mehr Info</button>
+        </div>
+      </div>
+      <div class="carousel-buttons">
+        <button onclick="prevSlide()">&#8592; Vorheriger</button>
+        <button onclick="nextSlide()">Nächster &#8594;</button>
+      </div>
+    </div>
+    <p id="extra-info" style="margin-top:20px; font-size:18px; font-style:italic;"></p>
+  </section>
+
+  <!-- Infos -->
+  <section class="content" id="info">
+    <h2>Über Brawl Stars</h2>
+    <p>Brawl Stars ist ein Mehrspieler-Actionspiel von Supercell. Wähle aus verschiedenen Brawlern, tritt in spannenden Arenen an und kämpfe mit deinem Team um den Sieg!</p>
+  </section>
+
+  <!-- Updates -->
+  <section class="content" id="updates">
+    <h2>Neueste Updates (Juli/August 2025)</h2>
+    <ul>
+      <li><strong>Records-System:</strong> ersetzt Mastery, neue Ziele & Belohnungen (Starr Drops, Legendary Starr Drops).</li>
+      <li><strong>Balance:</strong> Nerfs (Janet, Lumi, …) / Buffs (Stu, Mortis, Fang, …).</li>
+      <li><strong>Verbesserungen:</strong> XP-Anpassungen, Projektile durchdringen Terrain, leisere Level-Up-Sounds.</li>
+      <li><strong>Brawler-Reworks:</strong> Bull (neue Super & Gadget), Doug (neue Traits & Gadgets).</li>
+      <li><strong>Neue Maps & Modi:</strong> Love Swamp, Enchanted Forest, Hub, Rooftop, Brawl Hockey, Dodgeball.</li>
+      <li><strong>Ranked:</strong> Weniger Elo-Verlust ab Legendär III+, schnelleres Matchmaking.</li>
+      <li><strong>Wartungs-Update Juli:</strong> Buffs (Tick, Colt, Spike…), Nerfs (Draco, Lumi, Mr. P…), viele Bugfixes.</li>
+    </ul>
+  </section>
+
+  <!-- Tipps -->
+  <section class="content" id="tips">
+    <h2>Tipps für Spieler</h2>
+    <ul>
+      <li>Nutze die Map zu deinem Vorteil – Deckungen sind entscheidend.</li>
+      <li>Teamwork schlägt Einzelkämpfer – koordiniere Angriffe.</li>
+      <li>Wechsel regelmäßig den Brawler, um Gegner zu überraschen.</li>
+      <li>Behalte die Super-Fähigkeiten für kritische Momente.</li>
+      <li>Schalte neue Brawler frei, um mehr Spielstile auszuprobieren.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Fan-Seite – Alle Rechte bei Supercell ©
+  </footer>
+
+  <script>
+    const slide = document.getElementById('carousel-slide');
+    let index = 0;
+
+    function showInfo(text) {
+      document.getElementById("extra-info").innerText = text;
+    }
+
+    function nextSlide() {
+      index++;
+      if(index > slide.children.length - 1) index = 0;
+      slide.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    function prevSlide() {
+      index--;
+      if(index < 0) index = slide.children.length - 1;
+      slide.style.transform = `translateX(-${index * 100}%)`;
+    }
+  </script>
+</body>
+</html>
